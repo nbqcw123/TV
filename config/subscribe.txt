@@ -3,6 +3,29 @@
 # This is a list of subscription sources, with one subscription address per line
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
 
+https://iptv.b2og.com/txt/fmml_ipv6.txt
+https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv6.m3u
+https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u
+https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
+https://peterhchina.github.io/iptv/IPTV-V4.m3u
+https://peterhchina.github.io/iptv/Live.m3u
+https://live.hacks.tools/tv/iptv4.m3u
+http://www.52top.com.cn:678/downloads/migu.txt
+https://iptv-org.github.io/iptv/languages/zho.m3u
+
+# myIPTV-ipv4 (5134⭐, 1274频道, 命中357)
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
+
+# hujingguang cnTV1 (2162⭐, 405频道, 命中36)
+https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV1_ALL.m3u8
+
+# 浙江电信IPTV单播 (198⭐, 180频道, 命中49)
+https://raw.githubusercontent.com/LionixQ/Zhejiang_Telecom_IPTV/main/Zhejiang_Unicast/Zhejiang_Unicast.m3u
+
+# iptv-guardian healthy (190频道, 命中22)
+https://raw.githubusercontent.com/liang272/iptv-guardian/main/docs/healthy.m3u
 
 
 
